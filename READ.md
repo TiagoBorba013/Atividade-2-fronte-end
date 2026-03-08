@@ -2,13 +2,13 @@
 
 ## Informações Gerais
 
-Nome: Tiago Sousa de Borba
+Nome: Tiago Sousa de Borba 
 Matricula: 910976
 
 ## Tela de inspeção com navegador
 
-![alt text](<Captura de tela 2026-03-08 161420.png>)
-![alt text](<../Captura de tela 2026-03-08 163948.png>)
+![alt text](<images/Captura de tela 2026-03-08 161420.png>)
+![alt text](<Captura de tela 2026-03-08 163948.png>)
 
 
 
